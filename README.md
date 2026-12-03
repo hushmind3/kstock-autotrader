@@ -1,10 +1,5 @@
 # K-Stock Autotrader
 
-![K-STOCK · 한국주식 자동매매 — 소스 구성도](docs/media/source-map.svg)
-
-> **소스 구성도:** [확인한 원본 코드](https://github.com/hushmind3/kstock-autotrader/blob/9811ee2a980820289f7d04154447b4502638d98c/web/components/app-shell.tsx)를 기반으로 작성했습니다. 실제 실행 화면이나 기능 동작을 검증한 스크린샷이 아닙니다.
-
-
 키움증권 REST API/WebSocket과 한국투자증권 KIS Open API를 동시에 연결하는 자동매매 프로그램입니다. 로컬 PC와 Linux 클라우드가 같은 코드와 데이터 모델을 사용합니다. 웹 화면은 운용과 설정만 담당하고, 주문·감시·복구는 별도 `trading-engine` 프로세스가 담당합니다. 브라우저를 닫아도 엔진은 계속 실행됩니다.
 
 > 이 저장소는 실제 증권사 API를 호출하도록 구현되어 있습니다. 자격증명이 없을 때 가상 시세나 가짜 주문으로 대체하지 않습니다. 기본 상태는 `HALTED`, 기본 계좌 환경은 `paper`입니다.
